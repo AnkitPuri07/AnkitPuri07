@@ -56,7 +56,7 @@ Currently working on <strong>movie finder apps, portfolio websites</strong>, and
     <span style="background:#0A66C2;color:white;padding:6px 16px;border-radius:12px;margin:3px; box-shadow:0 0 12px #0A66C2; transition: all 0.3s;">LinkedIn 🔗</span>
   </a>
 
-  <a href="https://yourportfolio.com" target="_blank" style="text-decoration:none;">
+  <a href="https://portfolioankitpuri.vercel.app" target="_blank" style="text-decoration:none;">
     <span style="background:#FF6B00;color:white;padding:6px 16px;border-radius:12px;margin:3px; box-shadow:0 0 12px #FF6B00; transition: all 0.3s;">Portfolio 🌐</span>
   </a>
 </p>
