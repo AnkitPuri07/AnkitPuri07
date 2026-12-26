@@ -1,63 +1,62 @@
-<h1 align="center" style="font-size:3em; background: linear-gradient(90deg, #FF6B00, #FFD93D); -webkit-background-clip: text; color: transparent; text-shadow: 0 0 10px rgba(255,107,0,0.7);">
-🔥 Hi, I'm Ankit Puri 🔥
-</h1>
-
-<p align="center" style="font-size:1.2em; color:#EAEAEA;">
-💻 Full Stack Developer in the making | React & JavaScript Enthusiast | Creative Problem Solver
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,100:FFD93D&height=200&section=header&text=Hi,%20I'm%20Ankit%20Puri&fontSize=45&fontColor=ffffff" width="100%" alt="Hi, I'm Ankit Puri" />
 </p>
 
----
+<p align="center">
+  <b>Java Backend Developer | Spring Boot | React &amp; Next.js</b><br>
+  📍 Kathmandu, Nepal &nbsp;•&nbsp; 🚀 Open to opportunities
+</p>
 
-<h2 style="color:#FFD93D; text-shadow:0 0 8px #FF6B00;">🛠 Languages & Frameworks</h2>
+<hr>
+
+<h2>🛠 Languages &amp; Frameworks</h2>
 
 <p>
-  <span style="background:#61DAFB;color:black;padding:5px 12px;border-radius:12px;margin:3px; box-shadow: 0 0 8px #61DAFB;">React.js,</span>
-  <span style="background:#F7DF1E;color:black;padding:5px 12px;border-radius:12px;margin:3px; box-shadow: 0 0 8px #F7DF1E;">JavaScript,</span>
-  <span style="background:#06B6D4;color:white;padding:5px 12px;border-radius:12px;margin:3px; box-shadow: 0 0 8px #06B6D4;">Tailwind CSS,</span>
-  <span style="background:#E34F26;color:white;padding:5px 12px;border-radius:12px;margin:3px; box-shadow: 0 0 8px #E34F26;">HTML5,</span>
-  <span style="background:#1572B6;color:white;padding:5px 12px;border-radius:12px;margin:3px; box-shadow: 0 0 8px #1572B6;">CSS3</span>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
 </p>
+
+<h2>🗄 Data &amp; Tools</h2>
 
 <p>
-  <strong>Currently Learning:</strong>
-  <span style="background:#3178C6;color:white;padding:5px 12px;border-radius:12px;margin:3px; box-shadow:0 0 8px #3178C6;">TypeScript,</span>
-  <span style="background:#339933;color:white;padding:5px 12px;border-radius:12px;margin:3px; box-shadow:0 0 8px #339933;">Node.js</span>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
----
+<h2>🌟 What I Do</h2>
 
-<h2 style="color:#FFD93D; text-shadow:0 0 8px #FF6B00;">🌟 My Abilities</h2>
-
-<ul style="line-height:1.8; color:#EAEAEA;">
-  <li>💻 Build <strong>responsive & interactive web interfaces</strong> with React & Tailwind CSS</li>
-  <li>⚡ Create <strong>dynamic single-page applications</strong> with reusable components</li>
-  <li>🌐 Integrate and handle <strong>REST APIs</strong></li>
-
-  <li>📝 Write <strong>clean, readable, and maintainable code</strong></li>
-  <li>🔍 Debugging and problem-solving using <strong>JavaScript logic</strong></li>
-  <li>✨ Passion for <strong>learning new technologies</strong> like TypeScript & Node.js</li>
+<ul>
+  <li>⚙️ Build <b>REST APIs</b> and backend features with Java and Spring Boot</li>
+  <li>🔗 Work with <b>microservices</b> using gRPC and Feign Client</li>
+  <li>⚡ Improve performance with <b>query optimization</b> and Redis</li>
+  <li>🐞 Track down tricky bugs, including <b>race conditions</b></li>
+  <li>💻 Create web apps with <b>React</b> and <b>Next.js</b></li>
 </ul>
 
----
+<h2>📂 Projects</h2>
 
-<h2 style="color:#FFD93D; text-shadow:0 0 8px #FF6B00;">🎨 Fun Fact</h2>
+<ul>
+  <li><b>CivicConnect:</b> file complaints, track who is handling them and rate the work</li>
+  <li><b>BookVerse:</b> track books you've read, then exchange or sell them</li>
+  <li><b>LevellingUp:</b> goals, tasks, journal, XP and streaks</li>
+</ul>
 
-<p style="color:#EAEAEA; font-size:1.1em;">
-I’m passionate about building <strong>user-friendly websites</strong> and exploring <strong>full-stack development</strong>.<br>
-Currently working on <strong>movie finder apps, portfolio websites</strong>, and learning backend development with <strong>Node.js</strong>.
-</p>
-
----
-
-<h2 style="color:#FFD93D; text-shadow:0 0 8px #FF6B00;">🔗 Connect with Me</h2>
+<h2>🔗 Connect with Me</h2>
 
 <p>
-  <a href="https://www.linkedin.com/in/ankit-puri-838899321" target="_blank" style="text-decoration:none;">
-    <span style="background:#0A66C2;color:white;padding:6px 16px;border-radius:12px;margin:3px; box-shadow:0 0 12px #0A66C2; transition: all 0.3s;">LinkedIn 🔗</span>
-  </a>
-
-  <a href="https://portfolioankitpuri.vercel.app" target="_blank" style="text-decoration:none;">
-    <span style="background:#FF6B00;color:white;padding:6px 16px;border-radius:12px;margin:3px; box-shadow:0 0 12px #FF6B00; transition: all 0.3s;">Portfolio 🌐</span>
-  </a>
+  <a href="https://www.linkedin.com/in/ankit-puri-838899321"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://portfolioankitpuri.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF6B00?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:ankitpuri985@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,100:FFD93D&height=100&section=footer" width="100%" alt="" />
+</p>
