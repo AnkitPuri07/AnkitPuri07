@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Java Backend Developer | Spring Boot | React &amp; Next.js</b><br>
-  📍 Kathmandu, Nepal &nbsp;•&nbsp; 🚀 Open to opportunities
+   Kathmandu, Nepal &nbsp;•&nbsp;  Open to opportunities
 </p>
 
 <hr>
@@ -31,17 +31,17 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-<h2>🌟 What I Do</h2>
+<h2> What I Do</h2>
 
 <ul>
-  <li>⚙️ Build <b>REST APIs</b> and backend features with Java and Spring Boot</li>
-  <li>🔗 Work with <b>microservices</b> using gRPC and Feign Client</li>
-  <li>⚡ Improve performance with <b>query optimization</b> and Redis</li>
-  <li>🐞 Track down tricky bugs, including <b>race conditions</b></li>
-  <li>💻 Create web apps with <b>React</b> and <b>Next.js</b></li>
+  <li> Build <b>REST APIs</b> and backend features with Java and Spring Boot</li>
+  <li> Work with <b>microservices</b> using gRPC and Feign Client</li>
+  <li> Improve performance with <b>query optimization</b> and Redis</li>
+  <li> Track down tricky bugs, including <b>race conditions</b></li>
+  <li> Create web apps with <b>React</b> and <b>Next.js</b></li>
 </ul>
 
-<h2>📂 Projects</h2>
+<h2> Projects</h2>
 
 <ul>
   <li><b>CivicConnect:</b> file complaints, track who is handling them and rate the work</li>
